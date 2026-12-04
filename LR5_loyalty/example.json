@@ -1,0 +1,9 @@
+{
+  "operation_id": "demo-purchase-1",
+  "type": "purchase",
+  "customer_id": "C1042",
+  "store_id": "S12",
+  "check_number": "S12-000154",
+  "amount": "2490.00",
+  "occurred_at": "2026-11-10T14:32:05+07:00"
+}
